@@ -12,6 +12,12 @@ Sedoglavic's catalog (https://fmm.univ-lille.fr/) has a scheme for every format 
 
 The rank here is over ℂ, and witnesses take rational coefficients. Flip-graph searches (Kauers and Moosbauer, and later work) usually run over 𝔽₂ and then lift the scheme to ℤ by Hensel lifting. Some schemes found over 𝔽₂ have no known counterpart in characteristic 0, such as AlphaTensor's rank-47 scheme for 4 × 4 × 4. A scheme over 𝔽₂ doesn't certify anything here until it has been lifted and checked over ℚ.
 
+## Conductors of coefficient spaces
+
+For the 4 × 4 × 4 lower bound, work with the three lists of linear forms of a hypothetical short algorithm as subspaces of the coordinate algebra on its terms. The conductor (B : M) consists of words whose coordinatewise products with M all lie in B. Restricting a row argument to a generic hyperplane can enlarge this space. Comparing its dimensions before and after restriction, also for cyclic rotations of the tensor, rules out cases that a dimension count on just one chart leaves open.
+
+In the remaining three-dimensional system of column maps, algebraic derivations vary the generic hyperplane while fixing the coefficients of the system. Differentiating a decomposable row relation twice forces projective constancy of its factors. This step uses characteristic zero. The [Lean proof guide](https://github.com/NicholasWierenga/matmul-rank-4x4-lower-40/blob/99503fa14d84ca96aa90f45268038457992a8260/METHOD.md) gives the case split and the corresponding declarations.
+
 ## Ideas
 
 - Lower bounds are hard to certify. The best ones, such as Bläser's 19 for 3 × 3 × 3, rest on algebraic arguments that haven't been formalized. Small cases such as R(⟨2,2,2⟩) ≥ 7 might be within reach in Lean.
