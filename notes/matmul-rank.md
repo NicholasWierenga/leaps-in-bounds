@@ -16,7 +16,7 @@ The rank here is over ℂ, and witnesses take rational coefficients. Flip-graph 
 
 For the 4 × 4 × 4 lower bound, work with the three lists of linear forms of a hypothetical short algorithm as subspaces of the coordinate algebra on its terms. The conductor (B : M) consists of words whose coordinatewise products with M all lie in B. Restricting a row argument to a generic hyperplane can enlarge this space. Comparing its dimensions before and after restriction, also for cyclic rotations of the tensor, rules out cases that a dimension count on just one chart leaves open.
 
-In the remaining three-dimensional system of column maps, algebraic derivations vary the generic hyperplane while fixing the coefficients of the system. Differentiating a decomposable row relation twice forces projective constancy of its factors. This step uses characteristic zero. The [Lean proof guide](https://github.com/NicholasWierenga/matmul-rank-4x4-lower-40/blob/99503fa14d84ca96aa90f45268038457992a8260/METHOD.md) gives the case split and the corresponding declarations.
+In the remaining three-dimensional system of column maps, algebraic derivations vary the generic hyperplane while fixing the coefficients of the system. Differentiating a decomposable row relation twice forces projective constancy of its factors. This step uses characteristic zero. The [Lean proof guide](https://github.com/NicholasWierenga/matmul-rank-4x4-lower-40/blob/879ac7e4e413c470c8f92c40a545bbcba642b8a4/METHOD.md) gives the case split and the corresponding declarations.
 
 ## Ideas
 
